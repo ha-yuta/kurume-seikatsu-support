@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { colors, PHONE_NUMBER, PHONE_TEL_LINK, LINE_URL } from "@/lib/constants";
 import {
   CentralDottedCircle,
@@ -14,17 +13,11 @@ export default function Hero() {
   const goldBeige = "#C4A962";
   const softGold = "rgba(196, 169, 98, 0.5)";
 
-  const photos = [
-    { src: "/images/hero-storage-rack-v2.webp", alt: "突っ張り収納棚の作業事例", objectPosition: "50% 30%" },
-    { src: "/images/hero-kitchen-cabinet-v2.webp", alt: "キッチン収納の作業事例", objectPosition: "50% 40%" },
-    { src: "/images/hero-bed.webp", alt: "ベッド組み立ての作業事例", objectPosition: "50% 45%" },
-  ];
-
   return (
     <section
       style={{
         position: "relative",
-        minHeight: "100vh",
+        minHeight: "auto",
         backgroundColor: colors.cream,
         display: "flex",
         flexDirection: "column",
@@ -33,6 +26,7 @@ export default function Hero() {
     >
       {/* メインエリア */}
       <div
+        className="hero-main"
         style={{
           flex: 1,
           display: "flex",
@@ -158,37 +152,52 @@ export default function Hero() {
 
       {/* キャッチコピー */}
       <div
+        className="hero-copy"
         style={{
           textAlign: "center",
-          padding: "0 24px 40px",
+          padding: "0 24px 36px",
         }}
       >
-        <p
+        <h2
           style={{
-            fontSize: "clamp(18px, 3vw, 22px)",
+            fontSize: "clamp(24px, 4vw, 34px)",
             fontFamily: "var(--font-shippori), serif",
-            color: colors.text,
-            lineHeight: 2,
-            fontWeight: 400,
+            color: colors.darkGreen,
+            lineHeight: 1.7,
+            fontWeight: 500,
             margin: 0,
             letterSpacing: "0.5px",
           }}
         >
-          介護保険外の「ちょっと困った」もご相談ください
+          暮らしの困りごとを、まとめて解決。
+        </h2>
+        <p
+          style={{
+            fontSize: "16px",
+            color: colors.text,
+            marginTop: "18px",
+            letterSpacing: "0.3px",
+            lineHeight: 1.9,
+            maxWidth: "760px",
+            marginLeft: "auto",
+            marginRight: "auto",
+          }}
+        >
+          家具の組み立て・家具移動・片付け・清掃・小修繕など、暮らしのさまざまなお困りごとを地域密着でお手伝いします。
         </p>
         <p
           style={{
             fontSize: "16px",
             color: colors.lightText,
-            marginTop: "16px",
-            letterSpacing: "0.5px",
-            lineHeight: 1.8,
-            maxWidth: "500px",
+            marginTop: "10px",
+            letterSpacing: "0.3px",
+            lineHeight: 1.9,
+            maxWidth: "760px",
             marginLeft: "auto",
             marginRight: "auto",
           }}
         >
-          電球交換・片付け・草取りなど、制度では対応しにくい軽作業を出張でお手伝いします。
+          一般のご家庭から、介護・福祉関係者、不動産オーナー・管理会社様まで、幅広くご相談を承ります。
         </p>
         <p
           style={{
@@ -199,12 +208,13 @@ export default function Hero() {
             lineHeight: 1.8,
           }}
         >
-          東京都 東久留米市・小平市・西東京市
+          東京都東久留米市を拠点に、都内・近隣地域を中心に対応しています。関東エリアのご依頼もご相談ください。
         </p>
       </div>
 
       {/* CTAボタン */}
       <div
+        className="hero-cta"
         style={{
           display: "flex",
           flexDirection: "column",
@@ -214,6 +224,7 @@ export default function Hero() {
         }}
       >
         <div
+          className="hero-primary-actions"
           style={{
             display: "flex",
             justifyContent: "center",
@@ -283,45 +294,30 @@ export default function Hero() {
         </a>
       </div>
 
-      {/* 下部の3枚写真 */}
-      <div
-        style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(3, 1fr)",
-          gap: "4px",
-        }}
-        className="hero-photos"
-      >
-        {photos.map((photo, index) => (
-          <div
-            key={index}
-            style={{
-              position: "relative",
-              aspectRatio: "4/3",
-              overflow: "hidden",
-            }}
-          >
-            <Image
-              src={photo.src}
-              alt={photo.alt}
-              fill
-              sizes="(max-width: 768px) 100vw, 33vw"
-              style={{ objectFit: "cover", objectPosition: photo.objectPosition }}
-              priority={index === 0}
-              loading={index === 0 ? undefined : "lazy"}
-            />
-          </div>
-        ))}
-      </div>
-
       <style>{`
         @media (max-width: 768px) {
           .vertical-text-left,
           .vertical-text-right {
             display: none !important;
           }
-          .hero-photos {
-            grid-template-columns: 1fr !important;
+          .hero-main {
+            padding: 72px 18px 24px !important;
+          }
+          .hero-copy {
+            padding: 0 20px 28px !important;
+          }
+          .hero-cta {
+            padding: 0 20px 36px !important;
+          }
+          .hero-primary-actions {
+            width: 100%;
+            max-width: 340px;
+            flex-direction: column;
+            align-items: stretch;
+          }
+          .hero-primary-actions a {
+            justify-content: center;
+            text-align: center;
           }
         }
         @media (min-width: 769px) and (max-width: 1024px) {
