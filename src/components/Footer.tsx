@@ -1,6 +1,6 @@
 "use client";
 
-import { colors, PHONE_NUMBER } from "@/lib/constants";
+import { colors, PHONE_NUMBER, BUSINESS_HOURS } from "@/lib/constants";
 
 export default function Footer() {
   return (
@@ -36,7 +36,7 @@ export default function Footer() {
           東京都 東久留米市・小平市・西東京市エリアの<br />便利屋サービス
         </p>
         <p style={{ fontSize: "15px", opacity: 0.6, marginBottom: "32px", letterSpacing: "1px" }}>
-          電話: {PHONE_NUMBER} ／ 受付: 9:00〜18:00
+          電話: {PHONE_NUMBER} ／ 電話受付: {BUSINESS_HOURS}
         </p>
 
         <div

@@ -1,6 +1,16 @@
 "use client";
 
-import { colors, PHONE_NUMBER, PHONE_TEL_LINK, LINE_URL } from "@/lib/constants";
+import {
+  colors,
+  PHONE_NUMBER,
+  PHONE_TEL_LINK,
+  LINE_URL,
+  BUSINESS_HOURS,
+  BUSINESS_DAYS,
+  MESSAGE_HOURS_NOTE,
+  VOICEMAIL_NOTE,
+  URGENT_NOTE,
+} from "@/lib/constants";
 import AnimatedSection from "./AnimatedSection";
 
 export default function CTA() {
@@ -82,6 +92,8 @@ export default function CTA() {
         </p>
         <p style={{ fontSize: "16px", marginBottom: "40px", color: colors.text, lineHeight: 1.8, wordBreak: "keep-all" }}>
           LINE・お電話・SMS（ショートメッセージ）で、お気軽にご相談ください。
+          <br />
+          {MESSAGE_HOURS_NOTE}
         </p>
 
         <a
@@ -117,6 +129,9 @@ export default function CTA() {
           >
             電話で相談する
           </a>
+          <p style={{ fontSize: "14px", color: colors.lightText, marginTop: "16px", lineHeight: 1.8 }}>
+            {VOICEMAIL_NOTE}
+          </p>
         </div>
 
         <div style={{ marginTop: "32px" }}>
@@ -149,7 +164,12 @@ export default function CTA() {
         </div>
 
         <p style={{ fontSize: "16px", color: colors.lightText, marginTop: "36px", letterSpacing: "1px", lineHeight: 1.8 }}>
-          受付 9:00〜18:00 ／ 主に金・土・日<span style={{ whiteSpace: "nowrap" }}>（予約制）</span>
+          電話受付 {BUSINESS_HOURS}
+          <br />
+          {BUSINESS_DAYS}
+        </p>
+        <p style={{ fontSize: "14px", color: colors.lightText, marginTop: "12px", lineHeight: 1.8 }}>
+          {URGENT_NOTE}
         </p>
       </AnimatedSection>
     </section>

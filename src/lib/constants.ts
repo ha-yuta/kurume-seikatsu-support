@@ -20,8 +20,13 @@ export const PHONE_TEL_LINK = `tel:${PHONE_NUMBER}`;
 export const LINE_URL = "https://lin.ee/0YYiaRw";
 
 // ===== 営業情報 =====
-export const BUSINESS_HOURS = "9:00〜18:00";
-export const BUSINESS_DAYS = "金・土・日（予約制）";
+export const BUSINESS_HOURS = "9:00〜20:00";
+export const BUSINESS_DAYS = "曜日を問わず対応・事前予約制";
+
+// ===== 問い合わせ案内 =====
+export const MESSAGE_HOURS_NOTE = "LINE・SMSは24時間受け付けています。";
+export const VOICEMAIL_NOTE = "作業中などにより電話に出られないことがあります。その場合は、留守番電話にお名前とご用件を残してください。確認後、折り返しご連絡いたします。";
+export const URGENT_NOTE = "お急ぎのご相談は、受付時間外でもLINE・SMSでお送りください。確認でき次第ご連絡します。";
 
 // ===== サイト情報 =====
 export const SITE_NAME = "くるめ生活サポート";

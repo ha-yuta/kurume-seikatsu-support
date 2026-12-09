@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   title: "東久留米市の便利屋｜くるめ生活サポート（東京都・小平市・西東京市）",
   description:
-    "東京都東久留米市・小平市・西東京市エリアで電球交換、家具移動、片付け、草取りなど介護保険外の暮らしの困りごとをサポート。見積無料／作業前に料金説明し同意後に作業。受付9:00〜18:00、主に金土日（予約制）。電話070-2493-5340",
+    "東京都東久留米市・小平市・西東京市エリアで電球交換、家具移動、片付け、草取りなど介護保険外の暮らしの困りごとをサポート。見積無料／作業前に料金説明し同意後に作業。電話受付9:00〜20:00（LINE・SMSは24時間受付）、曜日を問わず対応・事前予約制。電話070-2493-5340",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
@@ -94,9 +94,9 @@ export default function RootLayout({
               openingHoursSpecification: [
                 {
                   "@type": "OpeningHoursSpecification",
-                  dayOfWeek: ["Friday", "Saturday", "Sunday"],
+                  dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
                   opens: "09:00",
-                  closes: "18:00",
+                  closes: "20:00",
                 },
               ],
             }),

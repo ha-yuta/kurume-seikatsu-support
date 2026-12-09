@@ -1,6 +1,6 @@
 "use client";
 
-import { colors, LINE_URL } from "@/lib/constants";
+import { colors, LINE_URL, BUSINESS_HOURS } from "@/lib/constants";
 import AnimatedSection from "./AnimatedSection";
 import SectionTitle from "./SectionTitle";
 
@@ -25,9 +25,9 @@ export default function AreaHours() {
           <polyline points="12 6 12 12 16 14" />
         </svg>
       ),
-      title: "受付時間",
-      main: "9:00〜18:00",
-      sub: null,
+      title: "電話受付",
+      main: BUSINESS_HOURS,
+      sub: "（LINE・SMSは24時間受付）",
       link: null,
     },
     {
@@ -40,8 +40,8 @@ export default function AreaHours() {
         </svg>
       ),
       title: "作業日",
-      main: "主に金・土・日",
-      sub: "（予約制）",
+      main: <>曜日を問わず<br />対応</>,
+      sub: "（事前予約制）",
       link: null,
     },
     {
