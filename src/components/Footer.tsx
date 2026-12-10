@@ -1,6 +1,6 @@
 "use client";
 
-import { colors, PHONE_NUMBER, BUSINESS_HOURS } from "@/lib/constants";
+import { colors, PHONE_NUMBER, BUSINESS_HOURS, INSTAGRAM_URL, FACEBOOK_URL } from "@/lib/constants";
 
 export default function Footer() {
   return (
@@ -68,6 +68,67 @@ export default function Footer() {
               {link.label}
             </a>
           ))}
+        </div>
+
+        <div style={{ marginBottom: "36px" }}>
+          <p
+            style={{
+              fontSize: "13px",
+              color: "rgba(255,255,255,0.5)",
+              letterSpacing: "2px",
+              marginBottom: "16px",
+            }}
+          >
+            公式SNS
+          </p>
+          <div style={{ display: "flex", justifyContent: "center", gap: "12px", flexWrap: "wrap" }}>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="くるめ生活サポートのInstagram"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "9px",
+                padding: "11px 18px",
+                border: "1px solid rgba(255,255,255,0.25)",
+                borderRadius: "999px",
+                color: colors.white,
+                textDecoration: "none",
+                fontSize: "14px",
+              }}
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" style={{ width: "19px", height: "19px" }} aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              Instagram
+            </a>
+            <a
+              href={FACEBOOK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="くるめ生活サポートのFacebook"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "9px",
+                padding: "11px 18px",
+                border: "1px solid rgba(255,255,255,0.25)",
+                borderRadius: "999px",
+                color: colors.white,
+                textDecoration: "none",
+                fontSize: "14px",
+              }}
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" style={{ width: "19px", height: "19px" }} aria-hidden="true">
+                <path d="M13.5 22v-8h2.8l.4-3.2h-3.2V8.7c0-.9.3-1.6 1.6-1.6h1.8V4.2c-.3 0-1.4-.2-2.6-.2-2.6 0-4.4 1.6-4.4 4.5v2.3H7V14h2.9v8h3.6z" />
+              </svg>
+              Facebook
+            </a>
+          </div>
         </div>
 
         {/* 個人情報の取り扱い */}

@@ -1,6 +1,6 @@
 "use client";
 
-import { colors } from "@/lib/constants";
+import { colors, GOOGLE_MAPS_URL } from "@/lib/constants";
 import AnimatedSection from "./AnimatedSection";
 import SectionTitle from "./SectionTitle";
 import { SectionDottedCircle } from "./Decorations";
@@ -68,6 +68,32 @@ export default function Testimonials() {
         >
           ※ご依頼者様のお声を、許可のうえ匿名で掲載しています。
         </p>
+
+        <div style={{ textAlign: "center", marginTop: "28px" }}>
+          <a
+            href={GOOGLE_MAPS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+              gap: "10px",
+              padding: "16px 28px",
+              borderRadius: "6px",
+              backgroundColor: colors.white,
+              border: `1px solid ${colors.lightGreen}`,
+              color: colors.darkGreen,
+              textDecoration: "none",
+              fontSize: "16px",
+              fontWeight: 600,
+              boxShadow: "0 2px 10px rgba(0,0,0,0.05)",
+            }}
+          >
+            <span aria-hidden="true" style={{ color: colors.amber, fontSize: "19px" }}>★</span>
+            Googleマップで口コミ・最新情報を見る
+          </a>
+        </div>
       </AnimatedSection>
     </section>
   );
