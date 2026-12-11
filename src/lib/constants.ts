@@ -21,6 +21,7 @@ export const LINE_URL = "https://lin.ee/0YYiaRw";
 export const INSTAGRAM_URL = "https://www.instagram.com/kurume_seikatsu_support/";
 export const FACEBOOK_URL = "https://www.facebook.com/share/1KKeZLbyTJ/?mibextid=wwXIfr";
 export const GOOGLE_MAPS_URL = "https://maps.app.goo.gl/67ThsL3wxAh7jZSi9";
+export const GAIJYU_ZERO_URL = "https://gaijyu-zero.com/";
 
 // ===== 営業情報 =====
 export const BUSINESS_HOURS = "9:00〜20:00";

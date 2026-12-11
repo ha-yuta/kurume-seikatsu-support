@@ -5,6 +5,7 @@ import WorkPhotos from "@/components/WorkPhotos";
 import TrustBadges from "@/components/TrustBadges";
 import Problems from "@/components/Problems";
 import Services from "@/components/Services";
+import PestControlReferral from "@/components/PestControlReferral";
 import OperatorProfile from "@/components/OperatorProfile";
 import Testimonials from "@/components/Testimonials";
 import Pricing from "@/components/Pricing";
@@ -26,6 +27,7 @@ export default function Home() {
       <TrustBadges />
       <Problems />
       <Services />
+      <PestControlReferral />
       <Testimonials />
       <Pricing />
       <Process />

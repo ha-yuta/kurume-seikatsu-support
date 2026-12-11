@@ -28,6 +28,14 @@ return <main className={styles.page}>
 <small>予約制・対応可能な日時をご案内します。24時間の緊急駆け付けを保証するものではありません。</small>
 </div></section>
 <section className={styles.section}><div className={styles.wrap}><p className={styles.kicker}>SERVICES</p><h2>こんな場面でご相談ください</h2><div className={styles.cards}>{work.map(([title,desc],i)=><article className={styles.card} key={title}><span>0{i+1}</span><h3>{title}</h3><p>{desc}</p></article>)}</div><p className={styles.muted}>※ご相談いただける業務例です。すべてに対応実績があるという意味ではありません。作業可否は内容や設備・安全条件により個別に判断します。</p></div></section>
+<section className={styles.pestPartner}><div className={styles.wrap}>
+<p className={styles.kicker}>PEST CONTROL PARTNER</p>
+<h2>管理物件の害獣・害虫被害もご相談ください</h2>
+<p>天井裏の物音、フンや悪臭、建物への侵入などが気になる場合は、提携専門業者「がいじゅうZERO」（運営：株式会社ABYSTEP）をご案内します。ネズミ・ハクビシン・アライグマ・コウモリなどの調査から、駆除、消臭・消毒、侵入口対策、修繕まで相談できます。</p>
+<div className={styles.freeSurvey}><span>現地調査・お見積り</span><strong>無料</strong></div>
+<p className={styles.pestNote}>※無料となるのは、提携専門業者による対応エリア内の現地調査・お見積りです。駆除・清掃・消毒・修繕等の作業は有料です。地域・建物状況等により対応可否があるため、事前に確認いたします。</p>
+<div className={styles.actions}><a className={styles.line} href={LINE_URL} target="_blank" rel="noopener noreferrer">LINEで無料調査を相談する</a></div>
+</div></section>
 <section className={styles.band}><div className={styles.wrap}><p className={styles.kicker}>OUR APPROACH</p><h2>小さなご依頼から、信頼を積み重ねる。</h2><p>家具組立・家具移動・片付けなどの作業経験を活かし、現場での状況確認と丁寧なご説明を大切にします。現場の様子を写真で報告するなど、担当者様が状況を把握しやすい対応を心がけます。</p><div className={styles.tags}><span>単発のご相談から</span><span>作業前の料金説明</span><span>写真付き報告に対応</span><span>請求書・銀行振込に対応</span></div></div></section>
 <section className={styles.section}><div className={styles.wrap}><p className={styles.kicker}>PRICE & AREA</p><h2>料金・対応エリア</h2><div className={styles.prices}><div><span>訪問サポート（軽作業1時間まで）</span><strong>5,500円（税込）</strong></div><div><span>延長30分</span><strong>2,000円（税込）</strong></div><div><span>現地確認・写真報告・半日作業・増員対応など</span><strong>個別お見積もり</strong></div></div><p className={styles.muted}>表示料金は近隣エリアの基本目安です。訪問先までの距離によっては、作業料金とは別に出張料金が発生する場合があります。遠方へのご依頼は移動距離・作業内容・所要時間を確認し、出張料金・高速料金・駐車料金・部材費等を含めて事前にお見積もりします。</p><h3>対応エリア</h3><p>東京都東久留米市を拠点に、東京・埼玉・神奈川・千葉・茨城・栃木・群馬など、関東一円からのご相談を承ります。遠方の物件も内容や日程に応じて対応を検討いたします。距離に応じて別途出張料金をいただく場合がありますので、まずは所在地とご依頼内容をお知らせください。</p></div></section>
 <section className={styles.stepsSection}><div className={styles.wrap}><p className={styles.kicker}>HOW IT WORKS</p><h2>ご相談から完了まで</h2><div className={styles.steps}>{flow.map(([title,desc],i)=><div className={styles.step} key={title}><b>0{i+1}</b><div><h3>{title}</h3><p>{desc}</p></div></div>)}</div><p className={styles.safety}>安全と法令遵守のため、電気工事や給排水設備の専門工事、危険な高所作業、許可を要する廃棄物の収集運搬などは対応対象外です。入居中のお部屋への立ち入りは必要な承諾・権限を確認します。</p></div></section>
